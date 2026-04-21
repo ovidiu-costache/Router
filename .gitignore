@@ -1,0 +1,6 @@
+.vscode
+*.zip
+Xterm*
+router0
+router1
+create_archive.sh
